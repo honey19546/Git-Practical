@@ -1,4 +1,4 @@
-print("Hello from Feature A")
+print("Hello from Git Merge")
 
 name = "Honey"
 
