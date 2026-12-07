@@ -1,4 +1,4 @@
-print("Hello, Welcome to Git Practical")
+print("Hello from Feature B")
 
 name = "Honey"
 
